@@ -5,13 +5,14 @@ import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { supabase } from "@/lib/supabase";
 
+
 const navLinks = [
     { href: "/", label: "لوحة التحكم" },
     { href: "/categories", label: "الأقسام" },
     { href: "/items", label: "الأصناف" },
     { href: "/extra-groups", label: "مجموعات الإضافات" },
+    { href: "/applications", label: "طلبات التوظيف" },
 ];
-
 export default function AdminShell({ children }: { children: ReactNode }) {
     const pathname = usePathname();
 

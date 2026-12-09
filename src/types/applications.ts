@@ -1,0 +1,25 @@
+export type ApplicationExportRow = {
+    id: string;
+    created_at: string;
+    full_name: string;
+    gender: "male" | "female";
+    marital_status: "single" | "married";
+    birth_date: string;
+    age: number;
+    document_type: "palestinian_id" | "blue_id";
+    family_town: string;
+    address: string;
+    phone: string;
+    email: string | null;
+    relative_name: string;
+    relative_phone: string;
+    positions: string | null;
+    expected_salary: number;
+    experience: string;
+    current_workplace: string | null;
+    preferred_shift: "morning" | "evening";
+    availability: "available" | "unavailable" | "university_student";
+    academic_level: string;
+    major: string | null;
+    knows_english: boolean;
+};
